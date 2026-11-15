@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support &amp; FAQ — BunkSafe</title>
+    <meta name="description" content="Official Apple App Store Support Center for BunkSafe. Get help with attendance calculations, iOS widgets, iCloud synchronization, and subscription management.">
+    <meta name="author" content="Mehraab Singh">
+    <meta name="theme-color" content="#000000">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://bunksafe.mehraab.ninja/support.html">
+
+    <!-- Favicon & Touch Icons -->
+    <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/icons/app-icon.png">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bunksafe.mehraab.ninja/support.html">
+    <meta property="og:title" content="Customer Support &amp; FAQ — BunkSafe">
+    <meta property="og:description" content="Need help with BunkSafe? Explore troubleshooting guides, widget setup, iCloud sync assistance, and direct developer contact.">
+    <meta property="og:image" content="https://bunksafe.mehraab.ninja/assets/images/og-image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://bunksafe.mehraab.ninja/support.html">
+    <meta property="twitter:title" content="Customer Support &amp; FAQ — BunkSafe">
+    <meta property="twitter:description" content="Need help with BunkSafe? Explore troubleshooting guides, widget setup, iCloud sync assistance, and direct developer contact.">
+    <meta property="twitter:image" content="https://bunksafe.mehraab.ninja/assets/images/og-image.png">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Structured Data Schema (FAQPage JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does BunkSafe calculate Safe Bunks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "BunkSafe calculates your attendance using the ratio: (Attended Lectures / Total Conducted Lectures) * 100. If your attendance exceeds your required target (such as 75%, 80%, or 85%), our algorithm determines the exact number of future consecutive classes you can safely skip without falling below that requirement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I add interactive widgets to my Home or Lock Screen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Press and hold any empty area on your Home Screen until the apps jiggle. Tap the '+' button in the top corner, search for 'BunkSafe', select your favorite widget size, and tap 'Add Widget'. You can now tap Present or Absent directly from the widget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I cancel or manage my BunkSafe subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open the iOS Settings app on your iPhone or iPad, tap your name / Apple ID at the top, select 'Subscriptions', choose 'BunkSafe', and tap 'Cancel Subscription'. Your access continues until the end of the current billing cycle."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does iCloud sync work between iPhone and iPad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All sync is handled directly by Apple CloudKit using your personal Apple ID. Ensure iCloud Drive is enabled in your device settings under Settings -> [Your Name] -> iCloud -> iCloud Drive."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Frosted Glass Navigation -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-link" aria-label="BunkSafe Home">
+                <div class="brand-icon">
+                    <img src="assets/icons/app-icon.png" alt="BunkSafe App Icon" width="34" height="34">
+                </div>
+                <span>BunkSafe</span>
+                <span class="brand-tag">Support</span>
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+                    <li><a href="support.html" class="active">Support</a></li>
+                    <li><a href="terms.html">Terms</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="https://apps.apple.com/app/bunksafe/id6787505960" target="_blank" rel="noopener noreferrer" class="nav-download-btn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 0.93-2.85-.9.04-1.99.6-2.63 1.35-.57.65-1.06 1.71-.93 2.73 1 .08 2.02-.48 2.63-1.23z"/>
+                    </svg>
+                    <span>App Store</span>
+                </a>
+            </div>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="support.html" class="active">Customer Support</a></li>
+                <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            </ul>
+            <a href="https://apps.apple.com/app/bunksafe/id6787505960" target="_blank" rel="noopener noreferrer" class="app-store-btn" style="width: 100%; justify-content: center;">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 0.93-2.85-.9.04-1.99.6-2.63 1.35-.57.65-1.06 1.71-.93 2.73 1 .08 2.02-.48 2.63-1.23z"/>
+                </svg>
+                <div class="app-store-text">
+                    <span class="app-store-subtitle">Download on the</span>
+                    <span class="app-store-title">App Store</span>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="badge-pill">
+                    <span class="badge-dot"></span>
+                    <span>OFFICIAL APPLE APP STORE SUPPORT</span>
+                </div>
+                <h1 class="page-title">How can we help?</h1>
+                <p class="page-meta">Dedicated customer support and troubleshooting guides for BunkSafe users</p>
+            </div>
+        </section>
+
+        <!-- Direct Contact Cards -->
+        <section class="container">
+            <div class="support-cards">
+                <div class="support-card">
+                    <div class="support-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Direct Email Support</h3>
+                    <p>Have an inquiry, edge case, or bug to report? Email developer Mehraab Singh directly. Average response within 24 hours.</p>
+                    <a href="mailto:mrb@mehraab.ninja" class="support-action-btn">
+                        <span>mrb@mehraab.ninja</span>
+                    </a>
+                </div>
+
+                <div class="support-card">
+                    <div class="support-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                            <line x1="2" y1="10" x2="22" y2="10"></line>
+                        </svg>
+                    </div>
+                    <h3>Apple Subscriptions</h3>
+                    <p>Learn how to view, manage, restore, or cancel your Pro subscription directly via Apple iOS Settings.</p>
+                    <a href="#subscriptions" class="support-action-btn">
+                        <span>Subscription Guide &darr;</span>
+                    </a>
+                </div>
+
+                <div class="support-card">
+                    <div class="support-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                        </svg>
+                    </div>
+                    <h3>iCloud &amp; Widgets Guide</h3>
+                    <p>Troubleshoot CloudKit synchronization and learn how to add interactive widgets to your Home and Lock Screen.</p>
+                    <a href="#widgets" class="support-action-btn">
+                        <span>Setup Guide &darr;</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="section-header" style="margin-top: 60px;">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-desc">Quick solutions to common questions and configurations.</p>
+            </div>
+
+            <div class="faq-section" style="margin-bottom: 80px;">
+                <div class="faq-group">
+                    <!-- Q1: Algorithm -->
+                    <div class="faq-accordion-item open">
+                        <button class="faq-question-btn" aria-expanded="true">
+                            <span>How does the Safe Bunks calculation algorithm work?</span>
+                            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-answer-content">
+                            <div class="faq-answer-body">
+                                <p>BunkSafe uses a real-time mathematical buffer equation:</p>
+                                <ul>
+                                    <li><strong>Current Attendance:</strong> <code>(Attended Classes ÷ Total Classes) × 100</code></li>
+                                    <li><strong>Safe Bunks Buffer (When Attendance &ge; Target):</strong> <code>⌊(Attended - Target × Total) ÷ Target⌋</code>. This represents the maximum number of future classes you can skip in a row while keeping your attendance at or above your cutoff (e.g. 75%, 80%, or 85%).</li>
+                                    <li><strong>Recovery Classes (When Attendance &lt; Target):</strong> <code>⌈(Target × Total - Attended) ÷ (1 - Target)⌉</code>. This gives you the precise number of consecutive lectures you must attend without skipping to recover safe standing.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q2: Widgets -->
+                    <div class="faq-accordion-item" id="widgets">
+                        <button class="faq-question-btn" aria-expanded="false">
+                            <span>How do I add interactive widgets to my iOS Home or Lock Screen?</span>
+                            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-answer-content">
+                            <div class="faq-answer-body">
+                                <p>Adding BunkSafe widgets takes less than 30 seconds:</p>
+                                <ol>
+                                    <li>Go to your iOS Home Screen, press and hold an empty area until apps begin to jiggle.</li>
+                                    <li>Tap the <strong>+ (Add)</strong> button in the upper corner.</li>
+                                    <li>Scroll down or type <strong>BunkSafe</strong> in the search bar.</li>
+                                    <li>Swipe through the small, medium, and large interactive widgets and tap <strong>Add Widget</strong>.</li>
+                                    <li>For Lock Screen widgets: Swipe down from top-left, press and hold your Lock Screen, tap <strong>Customize</strong>, tap the widget bar under the clock, and add BunkSafe.</li>
+                                </ol>
+                                <p>You can now log classes as attended or missed with a single tap directly from your widget without opening the app.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q3: iCloud Sync -->
+                    <div class="faq-accordion-item">
+                        <button class="faq-question-btn" aria-expanded="false">
+                            <span>What should I do if iCloud Sync is not updating across my devices?</span>
+                            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-answer-content">
+                            <div class="faq-answer-body">
+                                <p>BunkSafe uses Apple's native CloudKit technology. If records do not sync immediately between your iPhone and iPad, please verify:</p>
+                                <ol>
+                                    <li>Both devices are signed into the <strong>same Apple ID</strong>.</li>
+                                    <li>Check iOS <em>Settings &rarr; [Your Name] &rarr; iCloud &rarr; Saved to iCloud</em> and confirm <strong>BunkSafe</strong> and <strong>iCloud Drive</strong> are toggled ON.</li>
+                                    <li>Ensure Low Power Mode is not restricting background network activity.</li>
+                                    <li>Open BunkSafe on both devices while connected to Wi-Fi to allow Apple's CloudKit background synchronization to complete.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q4: Subscriptions -->
+                    <div class="faq-accordion-item" id="subscriptions">
+                        <button class="faq-question-btn" aria-expanded="false">
+                            <span>How do I cancel or manage my BunkSafe subscription?</span>
+                            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-answer-content">
+                            <div class="faq-answer-body">
+                                <p>All BunkSafe subscriptions and purchases are billed and managed securely through Apple In-App Purchases according to Apple App Store policies:</p>
+                                <ol>
+                                    <li>Open the <strong>Settings</strong> app on your iPhone or iPad.</li>
+                                    <li>Tap your <strong>Apple ID / Name</strong> at the top.</li>
+                                    <li>Tap <strong>Subscriptions</strong>.</li>
+                                    <li>Select <strong>BunkSafe</strong> from the list.</li>
+                                    <li>Tap <strong>Cancel Subscription</strong>.</li>
+                                </ol>
+                                <p>Upon cancellation, you will retain full access to Pro features until the end of the current paid billing period.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q5: Restore Purchases -->
+                    <div class="faq-accordion-item">
+                        <button class="faq-question-btn" aria-expanded="false">
+                            <span>How do I restore my purchases on a new iPhone or iPad?</span>
+                            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-answer-content">
+                            <div class="faq-answer-body">
+                                <p>If you got a new device or reinstalled BunkSafe:</p>
+                                <ol>
+                                    <li>Make sure your device is signed into the Apple ID used for the original purchase.</li>
+                                    <li>Open BunkSafe.</li>
+                                    <li>Navigate to <strong>Settings &rarr; Upgrade / Pro</strong>.</li>
+                                    <li>Tap <strong>Restore Purchases</strong>.</li>
+                                </ol>
+                                <p>Apple will verify your receipt and reactivate your features instantly at zero additional charge.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q6: Deleting Data -->
+                    <div class="faq-accordion-item">
+                        <button class="faq-question-btn" aria-expanded="false">
+                            <span>How can I delete all my attendance records and start fresh?</span>
+                            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-answer-content">
+                            <div class="faq-answer-body">
+                                <p>Starting a new semester or want a clean slate? Open BunkSafe &rarr; <strong>Settings &rarr; Privacy &amp; Data &rarr; Delete All Semester Data</strong>. This permanently purges all course records, attendance marks, and timetable schedules from your local device database and deletes synced copies from your private iCloud container.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direct Contact Callout Box -->
+            <div style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: var(--radius-xl); padding: 40px; text-align: center; margin-bottom: 80px;">
+                <h3 style="font-size: 24px; font-weight: 700; color: var(--text-white); margin-bottom: 12px;">Still need assistance?</h3>
+                <p style="font-size: 15px; color: var(--text-secondary); max-width: 560px; margin: 0 auto 24px;">
+                    We are always here to help college students succeed. Email us anytime with your question, feedback, or feature request.
+                </p>
+                <a href="mailto:mrb@mehraab.ninja" class="nav-download-btn" style="padding: 12px 24px; font-size: 15px;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 18px; height: 18px;">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <span>Contact mrb@mehraab.ninja</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Frosted Glass Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="brand-link" aria-label="BunkSafe Home">
+                        <div class="brand-icon">
+                            <img src="assets/icons/app-icon.png" alt="BunkSafe Logo" width="34" height="34">
+                        </div>
+                        <span>BunkSafe</span>
+                    </a>
+                    <p class="footer-tagline">
+                        Official Developer Support Center for Apple App Store compliance.
+                    </p>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h5>Navigation</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="index.html">Home Showcase</a></li>
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="index.html#simulator">Simulator</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h5>Compliance &amp; Legal</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="support.html">Customer Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h5>App Store Links</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="https://apps.apple.com/app/bunksafe/id6787505960" target="_blank" rel="noopener noreferrer">Download on iOS</a></li>
+                        <li><a href="mailto:mrb@mehraab.ninja">mrb@mehraab.ninja</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>
+                    &copy; <span id="currentYear">2026</span> Mehraab Singh. All rights reserved.
+                </div>
+                <div class="footer-compliance-note">
+                    Apple, iPhone, iPad, and iCloud are trademarks of Apple Inc.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
