@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy — BunkSafe</title>
-    <meta name="description" content="Official Privacy Policy for BunkSafe iOS app. Learn how we safeguard your academic schedule with 100% on-device storage, zero tracking, and encrypted Apple iCloud sync.">
+    <meta name="description" content="Official Privacy Policy for BunkSafe iOS app. Learn how we safeguard your academic schedule on-device and in private Apple iCloud, and how Google AdMob, App Tracking Transparency, and RevenueCat / Apple In-App Purchases work.">
     <meta name="author" content="Mehraab Singh">
     <meta name="theme-color" content="#000000">
 
@@ -104,7 +104,7 @@
                     <span>APPLE APP STORE COMPLIANCE</span>
                 </div>
                 <h1 class="page-title">Privacy Policy</h1>
-                <p class="page-meta">Last Updated: July 2026 · Developer: Mehraab Singh</p>
+                <p class="page-meta">Last Updated: December 2026 · Developer: Mehraab Singh</p>
             </div>
         </section>
 
@@ -117,15 +117,17 @@
                         <div class="toc-title">Table of Contents</div>
                         <ul class="toc-list">
                             <li><a href="#summary">1. Executive Summary</a></li>
-                            <li><a href="#data-collection">2. Zero Personal Data Collection</a></li>
+                            <li><a href="#data-collection">2. Account-Free Usage &amp; Minimal Data</a></li>
                             <li><a href="#local-storage">3. On-Device Storage</a></li>
                             <li><a href="#icloud-sync">4. Apple iCloud &amp; CloudKit</a></li>
                             <li><a href="#eventkit">5. Apple Calendar &amp; EventKit</a></li>
                             <li><a href="#widgets">6. Widgets &amp; Notifications</a></li>
-                            <li><a href="#tracking">7. No Advertising or Tracking</a></li>
-                            <li><a href="#deletion">8. Data Control &amp; Deletion</a></li>
-                            <li><a href="#children">9. Children’s Privacy</a></li>
-                            <li><a href="#contact">10. Contact Information</a></li>
+                            <li><a href="#tracking">7. Google AdMob, IDFA &amp; Consent</a></li>
+                            <li><a href="#purchases">8. In-App Purchases &amp; RevenueCat</a></li>
+                            <li><a href="#analytics">9. App Diagnostics &amp; Analytics</a></li>
+                            <li><a href="#deletion">10. Data Control &amp; Deletion</a></li>
+                            <li><a href="#children">11. Children’s Privacy</a></li>
+                            <li><a href="#contact">12. Contact Information</a></li>
                         </ul>
                     </div>
                 </aside>
@@ -139,34 +141,37 @@
                             </svg>
                         </div>
                         <div class="callout-text">
-                            <strong>Privacy Promise:</strong> BunkSafe is designed so that your college schedule and attendance remain 100% private to you. We do not maintain user databases, we do not require account sign-ups, and we never sell or share any user data.
+                            <strong>Privacy Promise:</strong> Your attendance records, courses, and schedules stay private on your device and in your personal Apple iCloud container. BunkSafe never requires account sign-ups and never sells your academic records. Free-tier ads are powered by Google AdMob with Apple App Tracking Transparency and GDPR/UMP consent controls, while BunkSafe Pro removes all ads completely.
                         </div>
                     </div>
 
                     <section class="legal-section" id="summary">
                         <h2>1. Executive Summary</h2>
                         <p>
-                            This Privacy Policy governs the BunkSafe software application ("the App", "BunkSafe") developed by Mehraab Singh ("Developer", "we", "us") for iOS, iPadOS, and macOS. It explains how information is stored, processed, and safeguarded when you use the App.
+                            This Privacy Policy governs the BunkSafe software application ("the App", "BunkSafe") developed by Mehraab Singh ("Developer", "we", "us") for iOS, iPadOS, and macOS. It explains what information is stored on-device, how optional Apple iCloud synchronization works, and how third-party services—specifically Google AdMob (advertising and consent), RevenueCat (in-app purchase entitlement management), and Firebase (diagnostics and anonymized usage analytics)—operate within the App.
                         </p>
                         <p>
-                            Our engineering approach is rooted in Apple’s privacy-by-design philosophy: we collect zero personal data, operate zero tracking analytics, and store everything locally on your personal device or inside your private Apple iCloud account.
+                            Our architecture keeps your academic schedule and attendance logs local to your device or inside your personal Apple CloudKit container. We do not operate proprietary user account servers and we never read, harvest, or sell your personal timetable or attendance entries.
                         </p>
                     </section>
 
                     <section class="legal-section" id="data-collection">
-                        <h2>2. Zero Personal Data Collection</h2>
+                        <h2>2. Account-Free Usage &amp; Minimal Data Processing</h2>
                         <p>
-                            BunkSafe does not require an account, profile, email address, phone number, or password. You can install and use the entire application immediately upon download without registering.
+                            BunkSafe does not require an account, profile, email address, phone number, or password. You can install and use the application immediately upon download without registering.
                         </p>
                         <p>
                             We do not collect or store:
                         </p>
                         <ul>
-                            <li>Your real name, student ID, email address, or college name</li>
-                            <li>Your location, GPS coordinates, or IP address logs</li>
-                            <li>Your course codes, professor contact information, or marks</li>
-                            <li>Your device advertising identifier (IDFA) or vendor identifier (IDFV)</li>
+                            <li>Your real name, student ID, email address, password, or college name</li>
+                            <li>Your precise GPS location or personal contact lists</li>
+                            <li>Your course names, lecture attendance logs, or exam grades on developer servers</li>
+                            <li>Payment card or Apple ID billing credentials (processed strictly by Apple Inc.)</li>
                         </ul>
+                        <p>
+                            For free-tier users, app diagnostics, in-app purchase restoration, and ad delivery rely only on standard pseudonymous or device-level identifiers as detailed in Sections 7, 8, and 9 below (with IDFA accessed strictly after explicit App Tracking Transparency authorization).
+                        </p>
                     </section>
 
                     <section class="legal-section" id="local-storage">
@@ -216,36 +221,62 @@
                     </section>
 
                     <section class="legal-section" id="tracking">
-                        <h2>7. No Advertising or Third-Party Tracking</h2>
+                        <h2>7. Google AdMob, Device Identifiers (IDFA) &amp; GDPR/UMP Consent</h2>
                         <p>
-                            BunkSafe is 100% ad-free. We do not integrate third-party advertising SDKs (such as Google AdMob, Unity, or Meta Ads) and we do not use third-party user behavioral tracking services (such as Firebase Analytics, Mixpanel, or AppsFlyer).
+                            To keep core attendance tracking free for students, the free tier of BunkSafe displays non-intrusive banner advertisements on secondary screens via <strong>Google AdMob</strong> (Google LLC, Publisher ID <code>pub-9167153251451938</code>). Upgrading to <strong>BunkSafe Pro</strong> immediately disables all advertisements and bypasses AdMob SDK initialization.
                         </p>
+                        <ul>
+                            <li><strong>Device Identifiers &amp; App Tracking Transparency (ATT / IDFA):</strong> In strict compliance with Apple’s App Tracking Transparency framework, BunkSafe asks for your explicit permission before accessing your device’s Identifier for Advertisers (<strong>IDFA</strong>) to deliver personalized ads or measure ad performance across apps and websites. If you tap <em>"Ask App Not to Track"</em>, your IDFA is never accessed and BunkSafe requests non-personalized / contextual ads only. You may change or revoke this permission anytime under <strong>iOS Settings &rarr; Privacy &amp; Security &rarr; Tracking &rarr; BunkSafe</strong>.</li>
+                            <li><strong>GDPR &amp; Regional Consent (Google UMP):</strong> For users in the European Economic Area (EEA), the United Kingdom, and Switzerland, BunkSafe integrates <strong>Google’s User Messaging Platform (UMP)</strong> to present a regional consent dialog prior to initializing ad requests, enabling you to grant, customize, or decline consent for ad personalization and device identifier usage.</li>
+                            <li><strong>Data Processed by Google AdMob:</strong> Depending on your ATT and UMP consent choices, Google Mobile Ads may process device/advertising identifiers, coarse IP-derived location (for regional ad delivery and fraud prevention), ad interaction signals, and SKAdNetwork attribution data. Your private courses and attendance logs are never shared with Google AdMob.</li>
+                            <li><strong>Third-Party Advertising Disclosures:</strong> You can review how Google uses data from apps using AdMob at <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+                        </ul>
+                    </section>
+
+                    <section class="legal-section" id="purchases">
+                        <h2>8. Apple In-App Purchases &amp; RevenueCat</h2>
                         <p>
-                            We do not sell, rent, monetize, or trade any user information with data brokers or marketing firms.
+                            BunkSafe offers optional paid upgrades (<strong>BunkSafe Pro</strong>) that unlock unlimited themes, advanced analytics, and an ad-free experience:
                         </p>
+                        <ul>
+                            <li><strong>Apple StoreKit Payment Processing:</strong> All payments, billing, receipts, and refunds are processed exclusively by <strong>Apple Inc.</strong> via Apple App Store In-App Purchases. BunkSafe never collects, views, or stores your payment card numbers or Apple ID financial details.</li>
+                            <li><strong>RevenueCat Entitlement Infrastructure:</strong> BunkSafe uses <strong>RevenueCat</strong> (RevenueCat, Inc.) together with Apple StoreKit 2 to verify App Store purchase receipts, grant Pro entitlements across reinstalls, and power <em>Restore Purchases</em>. RevenueCat processes an anonymous App User ID and App Store purchase/transaction metadata solely for entitlement verification and aggregated revenue reporting—no name, email, or academic data is sent. Learn more in the <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a>.</li>
+                        </ul>
+                    </section>
+
+                    <section class="legal-section" id="analytics">
+                        <h2>9. App Diagnostics &amp; Usage Analytics</h2>
+                        <p>
+                            To keep BunkSafe stable and improve product reliability, the App uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> (Google LLC):
+                        </p>
+                        <ul>
+                            <li><strong>Crash Diagnostics (Crashlytics):</strong> Collects anonymized crash stack traces, iOS version, and device model metadata when an unexpected error occurs so bugs can be diagnosed and resolved.</li>
+                            <li><strong>Usage Telemetry (Firebase Analytics):</strong> Measures high-level feature engagement (such as screen views, onboarding completion, and widget usage) using pseudonymous app-instance identifiers. Your attendance records, personal schedules, and subject names are never transmitted or linked to advertising profiles.</li>
+                        </ul>
                     </section>
 
                     <section class="legal-section" id="deletion">
-                        <h2>8. Data Control, Export &amp; Permanent Deletion</h2>
+                        <h2>10. Data Control, Export &amp; Permanent Deletion</h2>
                         <p>
-                            You have absolute ownership and control over all data created within BunkSafe:
+                            You retain control over your local academic records as well as your advertising and consent preferences:
                         </p>
                         <ul>
                             <li><strong>Local Database Purge:</strong> You can permanently wipe all courses, attendance records, and timetable data from the app at any time by going to <em>Settings &rarr; Privacy &amp; Data &rarr; Delete All Semester Data</em>.</li>
                             <li><strong>Uninstalling the App:</strong> Removing the app from your iOS device immediately deletes all local sandboxed data.</li>
                             <li><strong>iCloud Removal:</strong> You can delete any CloudKit backup stored in iCloud via iOS Settings &rarr; [Your Apple ID] &rarr; iCloud &rarr; Manage Account Storage &rarr; BunkSafe &rarr; Delete Documents and Data.</li>
+                            <li><strong>Tracking &amp; Ad Preferences:</strong> Disable IDFA tracking anytime in <em>iOS Settings &rarr; Privacy &amp; Security &rarr; Tracking</em>, or reset your advertising identifier / opt out of personalized ads across Apple and Google privacy settings.</li>
                         </ul>
                     </section>
 
                     <section class="legal-section" id="children">
-                        <h2>9. Children’s Privacy (COPPA Compliance)</h2>
+                        <h2>11. Children’s Privacy (COPPA Compliance)</h2>
                         <p>
-                            BunkSafe is designed for college and university students. Because BunkSafe does not collect any personal information whatsoever, it fully complies with the Children’s Online Privacy Protection Act (COPPA) and international data protection standards.
+                            BunkSafe is designed for college and university students and is not directed at children under 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal registration information from children, and ad requests are configured in accordance with applicable age-of-consent rules.
                         </p>
                     </section>
 
                     <section class="legal-section" id="contact">
-                        <h2>10. Contact Information &amp; App Store Inquiries</h2>
+                        <h2>12. Contact Information &amp; App Store Inquiries</h2>
                         <p>
                             If you have any questions or feedback regarding this Privacy Policy or BunkSafe’s data practices, please contact the developer directly:
                         </p>

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://yourdomain.com/sitemap.xml
+Sitemap: https://bunksafe.mehraab.ninja/sitemap.xml
